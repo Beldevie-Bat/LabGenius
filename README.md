@@ -48,9 +48,10 @@ L'utilisateur peut :
 - Journal du laboratoire avec entrées simulées
 - Affichage de la dernière séquence analysée
 - Mode sombre/clair bouton dans la navbar
+- *Technologies Utilisées HTML5  Structure de l'application CSS3 et javascript 
 
 
-###  Séquenceur 
+               Séquenceur 
 - Saisie de séquences ADN
 - Affichage en blocs colorés (A=rouge, T=bleu, G=jaune, C=vert)
 - Boutons :
@@ -62,12 +63,12 @@ L'utilisateur peut :
 - Métadonnées (longueur, %GC, extrait ARN)
 
 
-### Machine de Synthèse
+           Machine de Synthèse
 - Simulation de synthèse avec barre de progression animée
 - Calcul du taux de réussite basé sur la longueur et le %GC
 - Rapport détaillé à la fin (brin complémentaire, stats)
 
-###  Bibliothèque 
+             Bibliothèque 
 - Liste de gènes pré-enregistrés (GFP, résistance ampicilline, ...)
 - Clic sur un gène pour voir les détails
 - Boutons copier et favori pour chaque gène
@@ -75,7 +76,7 @@ L'utilisateur peut :
 
 
 
-###  Login
+               Login
 - Page de connexion 
 - Vérification simple (admin/labgenius)
 - Redirection vers l'accueil
@@ -87,7 +88,7 @@ L'utilisateur peut :
 
 
 
-## Choix de conception et qualité logicielle
+      Choix de conception et qualité logicielle
 
              Architecture
 J'ai essayé de bien séparer les choses :
@@ -182,4 +183,4 @@ en somme j'ai eu beaucoup de difficulté
 
 J'AI  fais DE MON MIEUX le stricte 
 minimun mais veridictement pour le 
-javascript j'ai demander de l'aide
+
